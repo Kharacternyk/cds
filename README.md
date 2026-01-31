@@ -13,3 +13,5 @@ Run `python bench.py`.
 ### Tests
 
 Install `pytest` and `hypothesis` and run `pytest test.py`.
+It will take a few minutes to complete due to the deliberate slowness
+of the key derivation function and a large amount of random inputs (100).
