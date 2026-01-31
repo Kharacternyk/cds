@@ -5,7 +5,8 @@ highest_character_code = ord("~")
 codebook_size = highest_character_code - lowest_character_code + 1
 mersenne_exponent = 521
 modulus = pow(2, mersenne_exponent) - 1
-digest_length = mersenne_exponent // 8 + (1 if mersenne_exponent % 8 else 0)
+# Mersenne exponents are always prime and therefore never divisible by 8
+digest_length = mersenne_exponent // 8 + 1
 
 
 class Polynomial:
@@ -53,9 +54,7 @@ def key_derivation_function(input: int, salt: bytes) -> int:
         dklen=digest_length,
     )
     result = int.from_bytes(result_bytes, byteorder="big")
-
-    if mersenne_exponent % 8:
-        result >>= 8 - mersenne_exponent % 8
+    result >>= 8 - mersenne_exponent % 8
 
     if result >= modulus:
         assert result == modulus
