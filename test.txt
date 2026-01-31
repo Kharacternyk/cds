@@ -1,0 +1,7 @@
+Purple square
+Orange circle
+Yellow rectangle
+Green rhombus
+Black triangle
+Cyan hexagon
+Turquoise octagon
