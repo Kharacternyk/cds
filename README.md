@@ -1,4 +1,4 @@
-# Example
+### Example
 
 1. Encrypt `test.txt` to `encrypted_test.txt`: `python encrypt.py test.txt 3`.
 2. Replace up to 4 arbitrary lines in `test.txt` with `-`.
@@ -6,10 +6,10 @@
 
 `decrypted_test.txt` should be the same as the original `test.txt`.
 
-# Benchmarks
+### Benchmarks
 
 Run `python bench.py`.
 
-# Tests
+### Tests
 
 Install `pytest` and `hypothesis` and run `pytest test.py`.
